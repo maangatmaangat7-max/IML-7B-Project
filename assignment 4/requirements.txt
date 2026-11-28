@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+scikit-learn>=1.8
+xgboost>=2.0
+torch>=2.2
+shap>=0.45
+notebook>=7.0
+nbformat>=5.0
+nbconvert>=7.0
+ipykernel>=6.0
+reportlab>=4.0

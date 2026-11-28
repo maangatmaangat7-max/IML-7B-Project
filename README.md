@@ -50,8 +50,16 @@ The second-semester variables make this an end-of-year-one prediction task, not 
 │   ├── build_part3_report.py            # Rebuilds the progress report PDF
 │   ├── discussion.md                    # Comparison write-up embedded in the notebook
 │   └── requirements.txt                 # Python dependencies
-├── assignment 4/                         # Reserved for Part 4
-├── Final Project/                        # Reserved for the final submission
+├── assignment 4/
+│   ├── Part 4 - Neural Network, Unsupervised Learning and Interpretability.ipynb  # Executed MLP / PCA / clustering / SHAP / fairness notebook
+│   ├── build_part4.py                   # Rebuilds and executes the Part 4 notebook
+│   ├── discussion.md                    # Comparison, interpretability and fairness write-up embedded in the notebook
+│   └── requirements.txt                 # Python dependencies
+├── Final Project/
+│   ├── Final Report - Predicting Student Dropout and Academic Success.pdf  # Part 5 written report (9 pages)
+│   ├── Final Integrated Notebook.ipynb  # Parts 1-4 concatenated with their executed outputs
+│   ├── build_final_report.py            # Rebuilds the report PDF
+│   └── build_final_notebook.py          # Rebuilds the integrated notebook
 └── data.csv                              # Local dataset input
 ```
 
@@ -94,6 +102,14 @@ Part 2 compares Gaussian and Bernoulli Naive Bayes against an unpruned and a tun
 
 Part 3 compares Random Forest, AdaBoost and XGBoost with Ridge / Lasso / Elastic-Net regularized logistic regression. Models are tuned by randomized or grid search and evaluated with nested cross-validation, followed by a single held-out test evaluation with bootstrap intervals. The best tuned models reach about 0.72 nested-CV macro F1, against 0.68 for the Part 2 baselines, and are statistically close to one another. The folder also holds the mid-semester progress report. See [assignment 3/README.md](assignment%203/README.md).
 
-## Planned work
+## Part 4: neural network, unsupervised learning and interpretability
 
-Part 4 will add a neural network, an unsupervised analysis and an interpretability and fairness discussion; Part 5 integrates everything into the final notebook, report and viva.
+Part 4 trains a PyTorch multilayer perceptron with dropout, weight decay and early stopping, and compares it with the best Part 3 model (tuned XGBoost) under the same nested cross-validation folds and a single held-out test evaluation: the two are statistically close (nested-CV macro F1 0.716 vs 0.725; test 0.696 vs 0.694). It also applies PCA and k-means / Ward clustering to the unlabelled students, and adds SHAP and permutation importance plus a subgroup fairness audit. See [assignment 4/README.md](assignment%204/README.md).
+
+## Part 5: final integration and report
+
+`Final Project/` holds the 9-page written report (with a deployment/monitoring note and a responsible-use statement) and the integrated notebook that concatenates Parts 1-4. See [Final Project/README.md](Final%20Project/README.md). The group presentation and viva are still to be prepared.
+
+## AI assistance
+
+The code, notebooks and report were developed with the assistance of Claude (Anthropic) through Claude Code.
