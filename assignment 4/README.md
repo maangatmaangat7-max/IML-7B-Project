@@ -4,9 +4,6 @@ A PyTorch MLP with dropout, weight decay and early stopping, compared with the b
 
 - `Part 4 - Neural Network, Unsupervised Learning and Interpretability.ipynb` — the executed deliverable: the MLP and its regularization ablation, nested-CV and held-out comparison with XGBoost, PCA / k-means / Ward analysis, SHAP and permutation importance, the subgroup fairness audit, and the written discussion (Section 7).
 - `Part 4 - Report.pdf` — the 3-page report for the portal (MLP, comparison, clustering/PCA, interpretability and fairness).
-- `build_part4_report.py` — rebuilds the report from the executed notebook's outputs (needs `reportlab`).
-- `build_part4.py` — regenerates and executes the notebook.
-- `discussion.md` — source text of the Section 7 write-up (embedded by the build script).
 - `requirements.txt` — dependencies.
 
 ## Task coverage (project brief, Part 4)
@@ -22,11 +19,10 @@ A PyTorch MLP with dropout, weight decay and early stopping, compared with the b
 
 ```bash
 pip install -r "assignment 4/requirements.txt"
-cd "assignment 4"
-python build_part4.py                 # rebuilds and executes the notebook (about 25 minutes on 4 cores)
-python build_part4.py --no-execute    # rebuild the notebook without running it
-python build_part4.py --refresh-text  # re-render the markdown (e.g. after editing discussion.md) into the executed notebook, keeping outputs
+jupyter notebook "assignment 4/Part 4 - Neural Network, Unsupervised Learning and Interpretability.ipynb"
 ```
+
+Run the notebook top to bottom (about 25 minutes on 4 cores).
 
 All random choices are seeded (`random_state=42`, PyTorch seed from the estimator). The notebook locates `data.csv` from either the repository root or this folder, repeats the Part 1 split and preprocessing, and keeps preprocessing inside each model pipeline so cross-validation folds do not leak. Class imbalance is handled by fold-local class weights in the loss, never by resampling. Re-running the notebook reproduces every number exactly, apart from the printed timings.
 

@@ -3,8 +3,6 @@
 Naive Bayes vs. decision tree on the project dataset (UCI Predict Students' Dropout and Academic Success).
 
 - `Part 2 - Supervised Learning Baseline.ipynb` — the executed deliverable: trained models, hand-worked information-gain/Gini split, cross-validation results, test-set check and the comparison write-up (Section 7).
-- `build_part2.py` — regenerates and executes the notebook.
-- `discussion.md` — source text of the Section 7 write-up (embedded by the build script).
 - `requirements.txt` — dependencies.
 
 ## Task coverage (project brief, Part 2)
@@ -20,12 +18,10 @@ Naive Bayes vs. decision tree on the project dataset (UCI Predict Students' Drop
 
 ```bash
 pip install -r "assignment 2/requirements.txt"
-cd "assignment 2"
-python build_part2.py          # rebuilds and executes the notebook (about 3 minutes)
-python build_part2.py --no-execute   # rebuild the notebook without running it
+jupyter notebook "assignment 2/Part 2 - Supervised Learning Baseline.ipynb"
 ```
 
-The notebook locates `data.csv` from either the repository root or this folder. It repeats the Part 1 split (`random_state=42`) and preprocessing so it runs on its own, and puts preprocessing inside each model pipeline so cross-validation folds do not leak.
+Run the notebook top to bottom (about 3 minutes). The notebook locates `data.csv` from either the repository root or this folder. It repeats the Part 1 split (`random_state=42`) and preprocessing so it runs on its own, and puts preprocessing inside each model pipeline so cross-validation folds do not leak.
 
 ## Headline results
 

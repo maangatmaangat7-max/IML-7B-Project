@@ -33,39 +33,12 @@ The second-semester variables make this an end-of-year-one prediction task, not 
 
 ```text
 .
-├── assignment 1/
-│   ├── Part 1 - Data Preparation.ipynb  # Executed data-preparation notebook
-│   ├── Part 1 - Project Proposal.pdf    # Part 1 proposal
-│   ├── build_part1.py                   # Rebuilds the Part 1 artifacts
-│   └── requirements.txt                 # Python dependencies
-├── assignment 2/
-│   ├── Part 2 - Supervised Learning Baseline.ipynb  # Executed Naive Bayes vs. decision tree notebook
-│   ├── build_part2.py                   # Rebuilds and executes the Part 2 notebook
-│   ├── discussion.md                    # Comparison write-up embedded in the notebook
-│   └── requirements.txt                 # Python dependencies
-├── assignment 3/
-│   ├── Part 3 - Ensembles and Hyperparameter Optimisation.ipynb  # Executed ensembles / regularization notebook
-│   ├── Part 3 - Progress Report.pdf     # Mid-semester progress report
-│   ├── build_part3.py                   # Rebuilds and executes the Part 3 notebook
-│   ├── build_part3_report.py            # Rebuilds the progress report PDF
-│   ├── discussion.md                    # Comparison write-up embedded in the notebook
-│   └── requirements.txt                 # Python dependencies
-├── assignment 4/
-│   ├── Part 4 - Neural Network, Unsupervised Learning and Interpretability.ipynb  # Executed MLP / PCA / clustering / SHAP / fairness notebook
-│   ├── Part 4 - Report.pdf              # Part 4 report for the portal (3 pages)
-│   ├── build_part4.py                   # Rebuilds and executes the Part 4 notebook
-│   ├── build_part4_report.py            # Rebuilds the Part 4 report PDF from the notebook outputs
-│   ├── discussion.md                    # Comparison, interpretability and fairness write-up embedded in the notebook
-│   └── requirements.txt                 # Python dependencies
-├── Final Project/
-│   ├── Final Report - Predicting Student Dropout and Academic Success.pdf  # Part 5 written report (9 pages)
-│   ├── Final Integrated Notebook.ipynb  # Parts 1-4 concatenated with their executed outputs
-│   ├── Final Presentation - Predicting Student Dropout.pptx  # 14-slide group presentation with transitions and animations
-│   ├── Viva Preparation.md              # Likely viva questions with short answers
-│   ├── build_final_report.py            # Rebuilds the report PDF
-│   ├── build_final_slides.py            # Rebuilds the presentation from the notebook figures
-│   └── build_final_notebook.py          # Rebuilds the integrated notebook
-└── data.csv                              # Local dataset input
+├── assignment 1/        # Part 1: proposal PDF, data-preparation notebook, requirements
+├── assignment 2/        # Part 2: Naive Bayes vs. decision tree notebook, one-page report PDF, requirements
+├── assignment 3/        # Part 3: ensembles notebook, progress report PDF, requirements
+├── assignment 4/        # Part 4: neural network / clustering / interpretability notebook, report PDF, requirements
+├── Final Project/       # Part 5: integrated notebook, final report PDF, group presentation (PPTX)
+└── data.csv             # Dataset used by every notebook
 ```
 
 ## Getting started
@@ -113,7 +86,7 @@ Part 4 trains a PyTorch multilayer perceptron with dropout, weight decay and ear
 
 ## Part 5: final integration and report
 
-`Final Project/` holds the 9-page written report (with a deployment/monitoring note and a responsible-use statement) and the integrated notebook that concatenates Parts 1-4. See [Final Project/README.md](Final%20Project/README.md). The group presentation and viva are still to be prepared.
+`Final Project/` holds the 9-page written report (with a deployment/monitoring note and a responsible-use statement), the integrated notebook that concatenates Parts 1-4, See [Final Project/README.md](Final%20Project/README.md).  It also holds the group presentation (14 slides with transitions and animations).
 
 ## AI assistance
 

@@ -4,9 +4,6 @@ Random Forest, AdaBoost and XGBoost, plus Ridge / Lasso / Elastic-Net regularize
 
 - `Part 3 - Ensembles and Hyperparameter Optimisation.ipynb` — the executed deliverable: tuned models, nested cross-validation, held-out test results and the comparison write-up (Section 7).
 - `Part 3 - Progress Report.pdf` — the 2-page mid-semester progress report (work completed, remaining plan, risks).
-- `build_part3.py` — regenerates and executes the notebook.
-- `build_part3_report.py` — regenerates the progress report PDF.
-- `discussion.md` — source text of the Section 7 write-up (embedded by the build script).
 - `requirements.txt` — dependencies.
 
 ## Task coverage (project brief, Part 3)
@@ -22,11 +19,10 @@ Random Forest, AdaBoost and XGBoost, plus Ridge / Lasso / Elastic-Net regularize
 
 ```bash
 pip install -r "assignment 3/requirements.txt"
-cd "assignment 3"
-python build_part3.py                 # rebuilds and executes the notebook (about 80 minutes on 4 cores)
-python build_part3.py --no-execute    # rebuild the notebook without running it
-python build_part3_report.py          # rebuild the progress report PDF
+jupyter notebook "assignment 3/Part 3 - Ensembles and Hyperparameter Optimisation.ipynb"
 ```
+
+Run the notebook top to bottom (about 80 minutes on 4 cores).
 
 All random choices are seeded (`random_state=42`). The notebook locates `data.csv` from either the repository root or this folder, repeats the Part 1 split and preprocessing, and keeps preprocessing inside each model pipeline so cross-validation folds do not leak. Class imbalance is handled by fold-local class/sample weights, never by resampling.
 

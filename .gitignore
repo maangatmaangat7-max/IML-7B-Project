@@ -6,3 +6,10 @@ tmp/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Kept locally, not part of the submitted deliverables
+Ml Project.pdf
+build_*.py
+discussion.md
+Viva Preparation.md
+.gitkeep
