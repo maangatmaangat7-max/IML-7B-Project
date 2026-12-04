@@ -3,6 +3,8 @@
 A PyTorch MLP with dropout, weight decay and early stopping, compared with the best Part 3 model; PCA and clustering of the unlabelled students; and an interpretability and fairness analysis on the project dataset (UCI Predict Students' Dropout and Academic Success).
 
 - `Part 4 - Neural Network, Unsupervised Learning and Interpretability.ipynb` — the executed deliverable: the MLP and its regularization ablation, nested-CV and held-out comparison with XGBoost, PCA / k-means / Ward analysis, SHAP and permutation importance, the subgroup fairness audit, and the written discussion (Section 7).
+- `Part 4 - Report.pdf` — the 3-page report for the portal (MLP, comparison, clustering/PCA, interpretability and fairness).
+- `build_part4_report.py` — rebuilds the report from the executed notebook's outputs (needs `reportlab`).
 - `build_part4.py` — regenerates and executes the notebook.
 - `discussion.md` — source text of the Section 7 write-up (embedded by the build script).
 - `requirements.txt` — dependencies.

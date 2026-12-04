@@ -52,7 +52,9 @@ The second-semester variables make this an end-of-year-one prediction task, not 
 │   └── requirements.txt                 # Python dependencies
 ├── assignment 4/
 │   ├── Part 4 - Neural Network, Unsupervised Learning and Interpretability.ipynb  # Executed MLP / PCA / clustering / SHAP / fairness notebook
+│   ├── Part 4 - Report.pdf              # Part 4 report for the portal (3 pages)
 │   ├── build_part4.py                   # Rebuilds and executes the Part 4 notebook
+│   ├── build_part4_report.py            # Rebuilds the Part 4 report PDF from the notebook outputs
 │   ├── discussion.md                    # Comparison, interpretability and fairness write-up embedded in the notebook
 │   └── requirements.txt                 # Python dependencies
 ├── Final Project/
