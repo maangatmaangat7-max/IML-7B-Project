@@ -60,7 +60,10 @@ The second-semester variables make this an end-of-year-one prediction task, not 
 ├── Final Project/
 │   ├── Final Report - Predicting Student Dropout and Academic Success.pdf  # Part 5 written report (9 pages)
 │   ├── Final Integrated Notebook.ipynb  # Parts 1-4 concatenated with their executed outputs
+│   ├── Final Presentation - Predicting Student Dropout.pptx  # 14-slide group presentation with transitions and animations
+│   ├── Viva Preparation.md              # Likely viva questions with short answers
 │   ├── build_final_report.py            # Rebuilds the report PDF
+│   ├── build_final_slides.py            # Rebuilds the presentation from the notebook figures
 │   └── build_final_notebook.py          # Rebuilds the integrated notebook
 └── data.csv                              # Local dataset input
 ```
